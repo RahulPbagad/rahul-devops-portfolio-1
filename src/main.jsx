@@ -88,8 +88,8 @@ function Hero() {
   const stats = [
     ['3.2 yrs', 'Total experience'],
     ['3 yrs', 'AWS experience'],
-    ['AWS EKS', 'RahulInfotech capstone'],
-    ['Jenkins', 'BoardGame CI/CD lab'],
+    ['Github Actions', 'EployeeDesk CI/CD Project'],
+    ['Jenkins', 'BoardGame CI/CD Project'],
   ]
 
   return (
@@ -110,7 +110,7 @@ function Hero() {
               Rahul Bagad <span aria-hidden="true">·</span> Pune, India
             </p>
             <p className="intro">
-              I'm Rahul Bagad, a Cloud &amp; DevOps Engineer with 3.2 years of professional experience and hands-on expertise in AWS, Azure, Kubernetes, Docker, Terraform, Jenkins, GitHub Actions and Argo CD. I focus on building secure cloud infrastructure, automating CI/CD pipelines, implementing GitOps workflows and improving application reliability through monitoring and proactive troubleshooting. My hands-on projects include <strong>AWS EKS and GitOps</strong> with Terraform and Argo CD, and <strong>Jenkins delivery pipelines</strong> with automated quality and security checks.
+              I'm Rahul Bagad, a Cloud &amp; DevOps Engineer with 3.2 years of professional experience and hands-on expertise in AWS, Azure, Kubernetes, Docker, Terraform,jenkins and Argo CD. I focus on building secure cloud infrastructure, automating CI/CD pipelines, implementing GitOps workflows and improving application reliability through monitoring and proactive troubleshooting. My hands-on projects include <strong>AWS EKS and GitOps</strong> with Terraform and Argo CD, and <strong>Github Actions delivery pipelines</strong> with automated quality and security checks.
             </p>
             <ul className="chips" aria-label="Areas of focus">
               <li>AWS &amp; Azure</li>
@@ -271,7 +271,7 @@ function App() {
             <div>
               <Server className="blue" aria-hidden="true" />
               <h3>Cloud &amp; DevOps Engineer</h3>
-              <p>3.2 years of overall experience, including 2 years with Azure.</p>
+              <p>3.2 years of overall experience, including 3 years with AWS.</p>
             </div>
             <div>
               <Layers3 className="blue" aria-hidden="true" />
