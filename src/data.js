@@ -12,7 +12,7 @@ const repo = (name) => profile.github + '/' + name
 export const projects = [
   {
     type: 'Hands-on capstone · AWS Mumbai',
-    title: 'RahulInfotech AWS EKS & GitOps Platform',
+    title: 'EployeeDesk AWS EKS & GitOps Platform',
     description: 'A development environment with Terraform-provisioned AWS infrastructure, a Flask API on EKS, PostgreSQL on RDS, and a frontend served by S3 and CloudFront.',
     tech: ['AWS', 'Terraform', 'GitHub Actions', 'EKS', 'Helm', 'Argo CD'],
     flows: [
