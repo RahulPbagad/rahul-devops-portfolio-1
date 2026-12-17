@@ -6,7 +6,7 @@ export const profile = {
   resume: '',
   email: 'rahulbagad2000@gmail.com',
   linkedin: 'https://www.linkedin.com/in/rahul-bagad-878434224/',
-  Phone : '8010836468'
+  Phone : '+91 8010836468',
 }
 
 const repo = (name) => profile.github + '/' + name
