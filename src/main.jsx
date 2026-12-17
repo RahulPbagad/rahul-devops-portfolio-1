@@ -108,14 +108,14 @@ function Project({ project, Icon }) {
   </article>
 }
 
-function Contact(rahulbagad2000@Gmail.com) {
+function Contact() {
   const [feedback, setFeedback] = useState('')
   async function copyEmail() {
     try {
       await navigator.clipboard.writeText(profile.email)
-      setFeedback('Email copied')
+      setFeedback('rahulbagad2000@Gmail.com')
     } catch {
-      setFeedback('Copy the address from the email link.')
+      setFeedback('rahulbagad2000@Gmail.com.')
     }
   }
   return <Section id="contact" title="Get in touch">
