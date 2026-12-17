@@ -1,6 +1,6 @@
 export const profile = {
   github: 'https://github.com/RahulPbagad',
-  photo: '',
+  photo: '/profile.webp',
   resume: '',
   email: 'rahulbagad2000@gmail.com',
   linkedin: 'https://www.linkedin.com/in/rahul-bagad-878434224/',
