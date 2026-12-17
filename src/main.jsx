@@ -42,7 +42,7 @@ function Navigation() {
 }
 
 function Hero() {
-  const stats = [['3.2 yrs', 'Total experience'], ['2 yrs', 'Azure experience'], ['AWS EKS', 'RahulInfotech capstone'], ['Jenkins', 'BoardGame CI/CD lab']]
+  const stats = [['3.2 yrs', 'Total experience'], ['3 yrs', 'AWS experience'], ['AWS EKS', 'RahulInfotech capstone'], ['Jenkins', 'BoardGame CI/CD lab']]
   return <section id="home" className="hero">
     <div className="wrap">
       <div className="hero-grid">
