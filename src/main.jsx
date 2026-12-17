@@ -113,11 +113,16 @@ function Contact() {
   async function copyEmail() {
     try {
       await navigator.clipboard.writeText(profile.email)
-      setFeedback('rahulbagad2000@Gmail.com')
+      setFeedback('Email copied')
     } catch {
-      setFeedback('rahulbagad2000@Gmail.com.')
+      setFeedback('Copy the address from the email link.')
     }
   }
+  {profile.phone && (
+  <a className="button secondary" href={`tel:${profile.phone}`}>
+    {profile.phone}
+  </a>
+)}
   return <Section id="contact" title="Get in touch">
     <div className="panel contact">
       <div><h3>Rahul Bagad</h3><p>Cloud &amp; DevOps Engineer · Pune, Maharashtra</p></div>
