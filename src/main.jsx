@@ -49,7 +49,12 @@ function Hero() {
         <motion.div initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.35 }}>
           <h1>Cloud <span className="orange">&amp; DevOps</span><br /><span className="blue">Engineer</span></h1>
           <p className="identity">Rahul Bagad <span aria-hidden="true">·</span> Pune, India</p>
-          <p className="intro">I work with cloud infrastructure and CI/CD automation. My hands-on projects cover <strong>AWS EKS and GitOps</strong> with Terraform and Argo CD, and <strong>Jenkins delivery pipelines</strong> with automated quality and security checks.</p>
+          <p className="intro">Hi, I'm Rahul Bagad, a Cloud & DevOps Engineer with 3.2 years of professional experience and hands-on expertise in cloud infrastructure, CI/CD automation, container orchestration, infrastructure as code and application monitoring.
+I work with AWS, Azure, Kubernetes, Docker, Terraform, Jenkins, GitHub Actions and Linux, with a strong focus on infrastructure automation, application reliability, security and systematic troubleshooting.
+To strengthen my practical expertise, I have implemented two comprehensive, production-style DevOps projects:
+RahulInfotech – AWS EKS & GitOps Platform: An end-to-end cloud infrastructure and application delivery platform using Terraform, Amazon EKS, ECR, Argo CD, Helm, GitHub Actions, RDS PostgreSQL, S3, CloudFront and Route 53, with integrated security and monitoring.
+BoardGame – Jenkins CI/CD & DevSecOps Pipeline: A twelve-stage CI/CD pipeline built on a seven-server AWS infrastructure, integrating Jenkins, Maven, SonarQube, Trivy, Nexus, Docker, Kubernetes, Prometheus and Grafana.
+I am passionate about building scalable, secure and reliable cloud environments, automating repetitive operational tasks and solving complex infrastructure challenges. My goal is to bridge the gap between development and operations through automation, continuous improvement and modern DevOps practices. <strong>AWS EKS and GitOps</strong> with Terraform and Argo CD, and <strong>Jenkins delivery pipelines</strong> with automated quality and security checks.</p>
           <ul className="chips" aria-label="Areas of focus"><li>AWS &amp; Azure</li><li>Terraform &amp; Kubernetes</li><li>CI/CD &amp; GitOps</li></ul>
           <div className="actions">
             {profile.resume && <a className="button primary" href={profile.resume} download>Download résumé (PDF)</a>}
