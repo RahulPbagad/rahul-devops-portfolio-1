@@ -1,12 +1,10 @@
-import { Phone } from "lucide-react"
-
 export const profile = {
   github: 'https://github.com/RahulPbagad',
   photo: '',
   resume: '',
   email: 'rahulbagad2000@gmail.com',
   linkedin: 'https://www.linkedin.com/in/rahul-bagad-878434224/',
-  Phone : '+91 8010836468',
+  phone: '+91 8010836468',
 }
 
 const repo = (name) => profile.github + '/' + name
