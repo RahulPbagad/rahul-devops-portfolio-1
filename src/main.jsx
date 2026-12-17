@@ -108,7 +108,7 @@ function Project({ project, Icon }) {
   </article>
 }
 
-function Contact() {
+function Contact(rahulbagad2000@Gmail.com) {
   const [feedback, setFeedback] = useState('')
   async function copyEmail() {
     try {
