@@ -49,7 +49,8 @@ function Hero() {
         <motion.div initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.35 }}>
           <h1>Cloud <span className="orange">&amp; DevOps</span><br /><span className="blue">Engineer</span></h1>
           <p className="identity">Rahul Bagad <span aria-hidden="true">·</span> Pune, India</p>
-          <p className="intro">Cloud & DevOps Engineer | AWS & Azure | Kubernetes | Terraform | CI/CD | GitOps | DevSecOps | Infrastructure Automation <strong>AWS EKS and GitOps</strong> with Terraform and Argo CD, and <strong>Jenkins delivery pipelines</strong> with automated quality and security checks.</p>
+          <p className="intro">I'm Rahul Bagad, a Cloud & DevOps Engineer with 3.2 years of professional experience and hands-on expertise in AWS, Azure, Kubernetes, Docker, Terraform, Jenkins, GitHub Actions and Argo CD.
+I focus on building secure cloud infrastructure, automating CI/CD pipelines, implementing GitOps workflows and improving application reliability through monitoring and proactive troubleshooting.<strong>AWS EKS and GitOps</strong> with Terraform and Argo CD, and <strong>Jenkins delivery pipelines</strong> with automated quality and security checks.</p>
           <ul className="chips" aria-label="Areas of focus"><li>AWS &amp; Azure</li><li>Terraform &amp; Kubernetes</li><li>CI/CD &amp; GitOps</li></ul>
           <div className="actions">
             {profile.resume && <a className="button primary" href={profile.resume} download>Download résumé (PDF)</a>}
